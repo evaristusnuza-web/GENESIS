@@ -1,0 +1,215 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    outline: none;
+    background: none;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+  }
+  img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+  }
+  body {
+    background-color: black;
+  }
+  .header {
+    max-width: 1400px;
+    padding: 10px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-transform: capitalize;
+    gap: 20px;
+  }
+  .logo{
+      color: gray;
+      font-size: 20px;
+      text-transform: capitalize;
+  }
+  .center {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+  }
+  .center-left{
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      color: white;
+  }
+  .center-left a{
+      text-transform: capitalize;
+      color: white;
+  
+  }
+  .country{
+      display: flex;
+      gap: 20px;
+      color: white;
+      font-size: 16px;
+      text-transform: capitalize;
+  }
+  .center img {
+    max-width: 10px;
+  }
+  .right {
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+  }
+  .input-head{
+      display: flex;
+      align-items: center;
+  }
+  
+  .input-head img {
+   max-width: 20px;
+   transform: translatex(-25px);
+  }
+  .rate-2{
+    padding-left: 2px;
+  }
+  
+  
+  .input {
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+  }
+  .user{
+      border: 1px solid grey;
+      border-radius:50%;
+  }
+
+  .main-section{
+    background-color: aliceblue;
+    max-width: 900px;
+    margin: auto;
+    border: 2px solid rgb(233, 103, 125);
+    border-radius: 40px;
+  }
+
+  
+
+  .top-row{
+    display: flex;
+    gap: 1rem;
+  }
+
+  .top-row-left{
+    flex-basis: 20%;
+  }
+.top-row-left img{
+    width: 30%;
+}
+
+  .top-row-right img{
+    width: 50px;
+    margin-left: 50px;
+    margin-top: 20px;
+  }
+  .top-row-center{
+    flex-basis: 50%;
+    display: flex;
+    gap: 1rem;
+    position: relative;
+    top: -30px;
+    transform: rotate(-5deg);
+  }
+  .top-row-center h1{
+    color: black;
+  }
+  .top-row-center h2{
+    font-size: 4rem;
+  }
+  .top-row-right{
+    flex-basis: 30%;
+    
+  }
+  .hero-section{
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+    padding: 20px;
+  }
+  
+  .arrow-left,.arrow-right{
+    box-shadow: 1px 1px 6px 1px rgb(228, 228, 228);
+    padding: 10px;
+    color: rgb(32, 28, 28);
+    font-weight: bold;
+  }
+  .second-child,.third-child,.fourth-child{
+    flex-basis: 26.6;
+  }
+
+  .center-bg{
+    background-image: url(./belaire_rose_750ml_front_bottle_shot_03-24-22-2-768x2040.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:8% 80%;
+  } 
+ 
+  .right-bg{
+    background-image: url(./belaire_rose_750ml_front_bottle_shot_03-24-22-2-768x2040.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+background-position: 25%,bottom;
+    
+  }
+  .left-bg{
+    background-image: url(./belaire_rose_750ml_front_bottle_shot_03-24-22-2-768x2040.png);
+    background-repeat: no-repeat;
+    background-size:cover;
+    background-position:top  ;
+  }
+  .first-child,.fith-child{
+    margin-top: 60px;
+  }
+  .general-bg{
+    width: 250px;
+    height: 150px;
+    box-shadow: 1px 1px 6px 1px rgb(228, 228, 228);
+    border-radius: 20px;
+  }
+  .btn-1{
+    border: 1px solid rgb(233, 90, 114);
+  }
+  .btn-2{
+    color: aliceblue;
+    border: 1px solid rgb(233, 90, 114);
+  }
+  .follow{
+    display: flex;
+    margin: 40px auto;
+  }
+  .abstract-head,.social-head{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: auto;
+    width: 50px;
+    gap: 40px;
+  }
+
+.abstract-2{
+  position: relative;
+  top: -20px;
+}
+.follow-btn{
+  background-color:rgb(252, 8, 122);
+  border: none;
+  padding:10px 20px;
+  color: aliceblue;
+  border-radius: 40px;
+  font-weight: bolder;
+  text-transform: capitalize;
+}
+ .social-3{
+  position: relative;
+  top: -10px;
+ }
