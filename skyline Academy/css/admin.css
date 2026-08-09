@@ -1,0 +1,54 @@
+/* ========================================================================== 
+   Admin CMS Styles
+   ========================================================================== */
+.admin-banner {
+  padding: var(--space-5);
+  border-radius: var(--radius-xl);
+  color: var(--color-white);
+  background: linear-gradient(135deg, #2a1300, var(--color-primary));
+  box-shadow: var(--shadow-lg);
+}
+
+.admin-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  margin-top: var(--space-4);
+}
+
+.admin-editor {
+  display: grid;
+  grid-template-columns: 1fr 0.9fr;
+  gap: var(--space-6);
+  align-items: start;
+}
+
+.editor-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+  padding: var(--space-3);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: #f7fbff;
+}
+
+.admin-upload-box {
+  display: grid;
+  place-items: center;
+  min-height: 180px;
+  padding: var(--space-5);
+  border: 2px dashed var(--color-line);
+  border-radius: var(--radius-lg);
+  text-align: center;
+  background: #fbfdff;
+}
+
+.low-stock {
+  color: #991b1b;
+  font-weight: 900;
+}
+
+@media (max-width: 1020px) {
+  .admin-editor { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student dashboard for SKYLINE ACADEMY.">
+  <title>Dashboard - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/dashboard.css">
+</head>
+<body data-page="dashboard">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container dashboard-grid">
+        <!-- Main dashboard column -->
+        <section class="stack">
+          <div class="welcome-panel">
+            <p class="page-hero__eyebrow">Welcome back</p>
+            <h1>Hello, <span data-user-name>Scholar</span>.</h1>
+            <p>You are currently preparing as a <strong data-user-class>FORM 5</strong> learner. Keep your streak alive and revise intelligently today.</p>
+            <div class="quick-actions">
+              <a class="btn btn--accent" href="quiz.html">Start Quiz</a>
+              <a class="btn btn--ghost" href="resources.html">Study Resources</a>
+              <a class="btn btn--ghost" href="tracker.html">Track Time</a>
+            </div>
+          </div>
+          <!-- Stats cards -->
+          <div class="grid grid--3">
+            <article class="stat-card"><span class="muted">Study streak</span><strong class="stat-card__value" data-streak-days>0</strong><span>days</span></article>
+            <article class="stat-card"><span class="muted">Total study time</span><strong class="stat-card__value" data-study-time>0 min</strong><span>recorded</span></article>
+            <article class="stat-card"><span class="muted">Quizzes taken</span><strong class="stat-card__value">8</strong><span>this month</span></article>
+          </div>
+          <!-- Recent activities -->
+          <article class="card">
+            <h2>Recent activities</h2>
+            <ul class="activity-list" data-activity-list></ul>
+          </article>
+          <!-- Teacher-only review tools -->
+          <article class="card hidden" data-teacher-tools>
+            <h2>Teacher review tools</h2>
+            <p class="muted">Approved teachers can review lesson drafts, suggest corrections, and prepare classroom practice tasks.</p>
+            <div class="flex"><a class="btn btn--small" href="resources.html">Review resources</a><a class="btn btn--small btn--ghost" href="quiz.html">Prepare quiz</a></div>
+          </article>
+        </section>
+        <!-- Coach and goals column -->
+        <aside class="stack">
+          <article class="card">
+            <h2>AI Coach recommendations</h2>
+            <ul class="recommendation-list" data-recommendations></ul>
+          </article>
+          <article class="card">
+            <h2>Weakness monitor</h2>
+            <ul class="goal-list" data-coach-weaknesses></ul>
+          </article>
+          <article class="card">
+            <h2>Upcoming goal</h2>
+            <p>Complete 40 Mathematics questions before Sunday.</p>
+            <div class="progress-line"><div class="progress-line__bar" style="width: 62%;"></div></div>
+          </article>
+        </aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/dashboard.js"></script>
+  <script type="module" src="../js/ai-coach.js"></script>
+</body>
+</html>

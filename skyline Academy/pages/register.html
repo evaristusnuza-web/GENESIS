@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Register for SKYLINE ACADEMY intelligent learning platform.">
+  <title>Register - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body data-page="register">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="auth-page">
+      <div class="container auth-shell">
+        <!-- Registration benefits -->
+        <aside class="auth-aside">
+          <p class="page-hero__eyebrow">Create your profile</p>
+          <h1>Your profile uses your initials by default.</h1>
+          <p>Track your class level, preferred subject, study streaks, quiz attempts, and protected digital entitlements.</p>
+          <div class="role-preview"><div class="role-preview__item">✓ Email verification ready</div><div class="role-preview__item">✓ Firebase Authentication ready</div><div class="role-preview__item">✓ Mobile Money checkout ready</div></div>
+        </aside>
+        <!-- Register form -->
+        <section class="auth-card" aria-labelledby="register-title">
+          <h2 id="register-title">Create account</h2>
+          <form class="form-grid" data-register-form>
+            <fieldset class="radio-card-group form-field--full">
+              <legend class="sr-only">Choose role</legend>
+              <label class="radio-card"><input type="radio" name="role" value="student" checked><strong>Student</strong><span class="muted">Learn and revise</span></label>
+              <label class="radio-card"><input type="radio" name="role" value="teacher"><strong>Teacher</strong><span class="muted">Correct and review</span></label>
+              <label class="radio-card"><input type="radio" name="role" value="admin"><strong>Admin</strong><span class="muted">Manage platform</span></label>
+            </fieldset>
+            <label class="form-field"><span class="form-label">First name</span><input class="input" name="firstName" required></label>
+            <label class="form-field"><span class="form-label">Last name</span><input class="input" name="lastName" required></label>
+            <label class="form-field"><span class="form-label">Email</span><input class="input" type="email" name="email" required></label>
+            <label class="form-field"><span class="form-label">Password</span><input class="input" type="password" name="password" minlength="6" required></label>
+            <label class="form-field"><span class="form-label">Current class</span><select class="select" name="currentClass" data-class-options></select></label>
+            <label class="form-field"><span class="form-label">Main subject</span><select class="select" name="subject" data-subject-options></select></label>
+            <div class="admin-code-panel form-field--full" data-admin-code-panel>
+              <label class="form-field"><span class="form-label">Special access code</span><input class="input" type="password" name="specialCode" placeholder="Required for teacher/admin"></label>
+            </div>
+            <div class="form-field--full"><button class="btn" type="submit">Create secure profile</button></div>
+            <p class="form-field--full muted">Already registered? <a href="login.html">Login</a></p>
+          </form>
+        </section>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/auth.js"></script>
+</body>
+</html>

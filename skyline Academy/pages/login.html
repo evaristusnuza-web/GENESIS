@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Login to SKYLINE ACADEMY as student, teacher, or admin.">
+  <title>Login - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body data-page="login">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="auth-page">
+      <div class="container auth-shell">
+        <!-- Welcome and role explanation -->
+        <aside class="auth-aside">
+          <p class="page-hero__eyebrow">Role-aware access</p>
+          <h1>Choose student, teacher, or admin before logging in.</h1>
+          <p data-role-copy>Student dashboard will focus on study progress and GCE preparation.</p>
+          <div class="role-preview">
+            <div class="role-preview__item"><strong>Students</strong><br>Quizzes, resources, AI tutor, flashcards, tracker, store.</div>
+            <div class="role-preview__item"><strong>Teachers</strong><br>Correction and lesson review tools when approved.</div>
+            <div class="role-preview__item"><strong>Admins</strong><br>Special-code CMS access for uploads, publishing, products, and orders.</div>
+          </div>
+        </aside>
+        <!-- Login form -->
+        <section class="auth-card" aria-labelledby="login-title">
+          <h2 id="login-title">Login to SKYLINE ACADEMY</h2>
+          <form class="stack" data-login-form>
+            <fieldset class="radio-card-group">
+              <legend class="sr-only">Choose role</legend>
+              <label class="radio-card"><input type="radio" name="role" value="student" checked><strong>Student</strong><span class="muted">Learning dashboard</span></label>
+              <label class="radio-card"><input type="radio" name="role" value="teacher"><strong>Teacher</strong><span class="muted">Review tools</span></label>
+              <label class="radio-card"><input type="radio" name="role" value="admin"><strong>Admin</strong><span class="muted">CMS control</span></label>
+            </fieldset>
+            <label class="form-field"><span class="form-label">Email</span><input class="input" type="email" name="email" autocomplete="email" required></label>
+            <label class="form-field"><span class="form-label">Password</span><input class="input" type="password" name="password" autocomplete="current-password" required></label>
+            <div class="admin-code-panel" data-admin-code-panel>
+              <label class="form-field"><span class="form-label">Special access code</span><input class="input" type="password" name="specialCode" placeholder="Admin/Teacher invite code"></label>
+              <p class="alert alert--warning">Production admin status must be enforced with Firebase custom claims. This frontend code is only a login prompt.</p>
+            </div>
+            <button class="btn" type="submit">Login securely</button>
+            <button class="btn btn--ghost" type="button" data-reset-password>Forgot password?</button>
+            <p class="muted">New here? <a href="register.html">Create an account</a></p>
+          </form>
+        </section>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/auth.js"></script>
+</body>
+</html>

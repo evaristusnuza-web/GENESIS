@@ -1,0 +1,52 @@
+/* ========================================================================== 
+   Activity Tracker Styles
+   ========================================================================== */
+.timer-card {
+  text-align: center;
+  padding: clamp(1.5rem, 5vw, 3rem);
+}
+
+.timer-display {
+  margin: var(--space-5) 0;
+  font-size: clamp(3rem, 12vw, 7rem);
+  line-height: 1;
+  color: var(--color-primary);
+  font-weight: 900;
+  letter-spacing: -0.05em;
+}
+
+.chart-grid {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(28px, 1fr));
+  gap: var(--space-2);
+  align-items: end;
+  min-height: 210px;
+  padding: var(--space-4);
+}
+
+.chart-bar {
+  min-height: 18px;
+  border-radius: 999px 999px 0 0;
+  background: linear-gradient(180deg, var(--color-accent), var(--color-primary));
+  box-shadow: var(--shadow-sm);
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: var(--space-2);
+}
+
+.calendar-day {
+  min-height: 42px;
+  display: grid;
+  place-items: center;
+  border-radius: var(--radius-sm);
+  background: #edf4fc;
+  color: var(--color-muted);
+}
+
+.calendar-day.is-active {
+  color: var(--color-white);
+  background: var(--color-primary);
+}

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shopping cart with digital/physical cart validation.">
+  <title>Cart - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shop.css">
+</head>
+<body data-page="shop">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container grid grid--2">
+        <!-- Cart items -->
+        <section class="stack"><div class="page-hero__panel"><p class="page-hero__eyebrow">Cart validation</p><h1>Your cart</h1><p>No mixed digital + physical orders. Digital and pickup orders require full payment. Physical shipping may use 50/50 deposit.</p></div><div class="stack" data-cart-list></div></section>
+        <!-- Cart summary -->
+        <aside class="card checkout-summary"><h2>Order rules</h2><label class="form-field"><span class="form-label">Delivery method</span><span><input type="radio" name="deliveryMethod" value="pickup" checked> Pickup after full payment</span><span><input type="radio" name="deliveryMethod" value="shipping"> Shipping</span></label><label class="form-field"><span class="form-label">Payment plan</span><span><input type="radio" name="paymentPlan" value="full" checked> Full payment</span><span><input type="radio" name="paymentPlan" value="deposit_50_50"> 50% deposit for shipping</span></label><div class="summary-row"><span>Subtotal</span><strong data-cart-subtotal>0 XAF</strong></div><div class="summary-row summary-row--total"><span>Total</span><strong data-cart-total>0 XAF</strong></div><div class="flex"><a class="btn" href="checkout.html">Proceed to checkout</a><button class="btn btn--ghost" data-clear-cart type="button">Clear</button></div></aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/shop.js"></script>
+</body>
+</html>

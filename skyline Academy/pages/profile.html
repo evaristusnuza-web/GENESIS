@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Edit SKYLINE ACADEMY profile and download history.">
+  <title>Profile - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/auth.css">
+</head>
+<body data-page="profile">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container grid grid--2">
+        <!-- Profile form -->
+        <section class="card"><p class="page-hero__eyebrow">My profile</p><h1>Edit profile</h1><div class="flex" style="align-items:center"><div class="avatar-initials" data-profile-initials>SA</div><span data-current-user>Guest</span></div><form class="form-grid" style="margin-top:1rem"><label class="form-field"><span class="form-label">First name</span><input class="input" placeholder="Student"></label><label class="form-field"><span class="form-label">Last name</span><input class="input" placeholder="Academy"></label><label class="form-field"><span class="form-label">Avatar upload</span><input class="input" type="file" accept="image/*"></label><label class="form-field"><span class="form-label">Notification preference</span><select class="select"><option>Email reminders</option><option>Weekly summary only</option><option>Off</option></select></label><div class="form-field--full"><button class="btn" type="button" onclick="window.SkylineToast('Profile changes saved in demo mode.','success')">Save profile</button></div></form></section>
+        <!-- Security and downloads -->
+        <aside class="stack"><article class="card"><h2>Security</h2><button class="btn btn--ghost" data-reset-password type="button">Change password</button><button class="btn btn--danger" data-logout type="button">Logout</button></article><article class="card"><h2>Linked parent account</h2><p class="muted">No parent linked in MVP. Parent dashboards are post-launch.</p></article><article class="card"><h2>Download history</h2><ul class="goal-list"><li class="goal-item"><span>Protected files appear here after entitlement creation.</span><span class="badge badge--primary">Secure</span></li></ul></article></aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/auth.js"></script>
+</body>
+</html>
