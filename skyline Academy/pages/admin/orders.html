@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin order management and cash balance confirmation.">
+  <title>Admin Orders - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../../css/global.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body data-page="admin-orders">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section"><div class="container stack">
+      <!-- Admin banner -->
+      <section class="admin-banner"><p class="page-hero__eyebrow">Orders management</p><h1>View orders, filter statuses, update fulfillment, confirm cash balance, and print receipts.</h1><nav class="admin-nav"><a class="btn btn--ghost" href="dashboard.html">Overview</a><a class="btn btn--ghost" href="lessons.html">Lessons</a><a class="btn btn--ghost" href="questions.html">Questions</a><a class="btn btn--ghost" href="products.html">Products</a></nav></section>
+      <!-- Order filters and table -->
+      <section class="card"><div class="library-toolbar"><h2>Orders</h2><div class="flex"><select class="select"><option>All payment statuses</option><option>unpaid</option><option>deposit_paid</option><option>fully_paid</option></select><select class="select"><option>All fulfillment statuses</option><option>processing</option><option>out_for_delivery</option><option>delivered</option></select><button class="btn btn--ghost" onclick="print()" type="button">Print invoice</button></div></div><div class="alert alert--warning">Only Cloud Functions and verified webhooks should update payment status. Admin cash balance confirmation must call confirmCashBalance.</div><div class="table-wrap" style="margin-top:1rem"><table class="table"><thead><tr><th>ID</th><th>Payment</th><th>Fulfillment</th><th>Total</th><th>Action</th></tr></thead><tbody data-orders-table></tbody></table></div><div class="flex" style="margin-top:1rem"><button class="btn btn--accent" onclick="window.SkylineToast('Cash balance confirmation should call secure Cloud Function.','warning')" type="button">Confirm cash balance</button><button class="btn" onclick="window.SkylineToast('Fulfillment update saved in demo mode.','success')" type="button">Update fulfillment</button></div></section>
+    </div></main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../../js/config.js"></script>
+  <script type="module" src="../../js/components.js"></script>
+  <script type="module" src="../../js/admin.js"></script>
+</body>
+</html>

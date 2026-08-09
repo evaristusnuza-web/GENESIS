@@ -1,0 +1,59 @@
+/* ========================================================================== 
+   Quiz Interface Styles
+   ========================================================================== */
+.quiz-shell {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: var(--space-6);
+}
+
+.quiz-question {
+  padding: clamp(1.2rem, 4vw, 2.2rem);
+  border-radius: var(--radius-xl);
+  background: var(--color-white);
+  border: 1px solid rgba(15, 76, 129, 0.12);
+  box-shadow: var(--shadow-md);
+}
+
+.option-list {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+.option-card {
+  display: flex;
+  gap: var(--space-3);
+  align-items: center;
+  padding: var(--space-4);
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-md);
+  background: #fbfdff;
+  cursor: pointer;
+  transition: transform var(--transition), border-color var(--transition), background var(--transition);
+}
+
+.option-card:hover,
+.option-card.is-selected {
+  transform: translateX(4px);
+  border-color: var(--color-primary);
+  background: var(--color-primary-100);
+}
+
+.option-card.is-correct { border-color: var(--color-emerald); background: #dcfce7; }
+.option-card.is-wrong { border-color: var(--color-danger); background: #fee2e2; }
+
+.timer-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.5rem 0.9rem;
+  border-radius: 999px;
+  color: var(--color-primary);
+  background: var(--color-primary-100);
+  font-weight: 900;
+}
+
+@media (max-width: 950px) {
+  .quiz-shell { grid-template-columns: 1fr; }
+}

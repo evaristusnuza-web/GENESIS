@@ -1,0 +1,65 @@
+/* ========================================================================== 
+   Flashcard Interface Styles
+   ========================================================================== */
+.deck-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.flashcard-stage {
+  perspective: 1200px;
+  min-height: 340px;
+}
+
+.flashcard {
+  position: relative;
+  width: min(680px, 100%);
+  min-height: 320px;
+  margin: 0 auto;
+  transform-style: preserve-3d;
+  transition: transform 500ms ease;
+  cursor: pointer;
+}
+
+.flashcard.is-flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard__face {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: var(--space-8);
+  border-radius: var(--radius-xl);
+  backface-visibility: hidden;
+  background: var(--color-white);
+  border: 1px solid rgba(15, 76, 129, 0.14);
+  box-shadow: var(--shadow-lg);
+  text-align: center;
+  font-size: var(--text-xl);
+}
+
+.flashcard__back {
+  transform: rotateY(180deg);
+  color: var(--color-white);
+  background: linear-gradient(135deg, var(--color-primary), #1e88d6);
+}
+
+.review-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-5);
+}
+
+@media (max-width: 900px) {
+  .deck-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 560px) {
+  .deck-grid { grid-template-columns: 1fr; }
+  .flashcard__face { padding: var(--space-5); }
+}

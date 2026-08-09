@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Flashcard spaced repetition study tool.">
+  <title>Flashcards - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/flashcards.css">
+</head>
+<body data-page="flashcards">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content">
+      <!-- Page hero -->
+      <section class="page-hero"><div class="container page-hero__panel"><p class="page-hero__eyebrow">Spaced repetition</p><h1>Build decks, flip cards, and review smarter.</h1><button class="btn btn--accent" data-modal-open="deck-modal" type="button">Create deck</button></div></section>
+      <!-- Deck list and review mode -->
+      <section class="section--compact"><div class="container stack"><div class="deck-grid" data-deck-grid></div><article class="card"><div class="flex--between"><h2 data-active-deck-title>Open a deck</h2><span class="badge badge--primary" data-card-progress>0 / 0</span></div><div class="flashcard-stage" data-flashcard-stage><div class="empty-state">Choose a deck to begin review.</div></div><div class="review-actions"><button class="btn btn--danger" data-review-rating="0" type="button">Again</button><button class="btn btn--ghost" data-review-rating="1" type="button">Hard</button><button class="btn" data-review-rating="2" type="button">Good</button><button class="btn btn--accent" data-review-rating="3" type="button">Easy</button></div></article><article class="card"><h2>Add card to active deck</h2><form class="form-grid" data-card-form><label class="form-field"><span class="form-label">Front</span><textarea class="textarea" name="front" required></textarea></label><label class="form-field"><span class="form-label">Back</span><textarea class="textarea" name="back" required></textarea></label><div class="form-field--full"><button class="btn" type="submit">Add card</button></div></form></article></div></section>
+    </main>
+    <!-- Create deck modal -->
+    <div class="modal-backdrop" id="deck-modal"><div class="modal"><h2>Create deck</h2><form class="stack" data-deck-form><label class="form-field"><span class="form-label">Deck title</span><input class="input" name="title" required></label><label class="form-field"><span class="form-label">Subject</span><select class="select" name="subject"><option>Mathematics</option><option>Physics</option><option>Chemistry</option><option>Biology</option></select></label><button class="btn" type="submit">Save deck</button><button class="btn btn--ghost" data-modal-close="deck-modal" type="button">Cancel</button></form></div></div>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/flashcards.js"></script>
+</body>
+</html>

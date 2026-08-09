@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="SKYLINE ACADEMY admin CMS dashboard.">
+  <title>Admin Dashboard - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../../css/global.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/dashboard.css">
+  <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body data-page="admin-dashboard">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container stack">
+        <!-- Admin banner -->
+        <section class="admin-banner"><p class="page-hero__eyebrow">Admin CMS</p><h1>Manage lessons, questions, products, orders, corrections, and uploads.</h1><nav class="admin-nav"><a class="btn btn--accent" href="lessons.html">Lessons</a><a class="btn btn--ghost" href="questions.html">Questions</a><a class="btn btn--ghost" href="products.html">Products</a><a class="btn btn--ghost" href="orders.html">Orders</a></nav></section>
+        <!-- Overview statistics -->
+        <section class="grid grid--4"><article class="stat-card"><span>Lessons</span><strong class="stat-card__value" data-stat-lessons>0</strong></article><article class="stat-card"><span>Questions</span><strong class="stat-card__value" data-stat-questions>0</strong></article><article class="stat-card"><span>Products</span><strong class="stat-card__value" data-stat-products>0</strong></article><article class="stat-card"><span>Orders</span><strong class="stat-card__value" data-stat-orders>0</strong></article></section>
+        <!-- Recent orders and low stock -->
+        <section class="grid grid--2"><article class="card"><h2>Recent orders</h2><div class="table-wrap"><table class="table"><thead><tr><th>ID</th><th>Payment</th><th>Fulfillment</th><th>Total</th><th>Action</th></tr></thead><tbody data-orders-table></tbody></table></div></article><article class="card"><h2>Low stock alerts</h2><ul class="goal-list" data-low-stock></ul></article></section>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../../js/config.js"></script>
+  <script type="module" src="../../js/components.js"></script>
+  <script type="module" src="../../js/admin.js"></script>
+</body>
+</html>

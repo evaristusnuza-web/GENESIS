@@ -1,0 +1,16 @@
+{
+  "name": "skyline-academy-functions",
+  "version": "1.0.0",
+  "description": "Firebase Cloud Functions for SKYLINE ACADEMY payments, orders, webhooks, and downloads.",
+  "main": "index.js",
+  "engines": {
+    "node": "20"
+  },
+  "scripts": {
+    "lint": "node --check index.js && node --check orders.js && node --check payments.js && node --check webhooks.js && node --check downloads.js"
+  },
+  "dependencies": {
+    "firebase-admin": "^12.5.0",
+    "firebase-functions": "^5.1.1"
+  }
+}

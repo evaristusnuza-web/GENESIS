@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Secure Campay checkout for SKYLINE ACADEMY.">
+  <title>Checkout - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/shop.css">
+</head>
+<body data-page="shop">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container grid grid--2">
+        <!-- Checkout form -->
+        <section class="card"><p class="page-hero__eyebrow">Campay checkout</p><h1>Pay with MTN MoMo or Orange Money</h1><form class="form-grid" data-checkout-form>
+          <label class="form-field"><span class="form-label">Full name</span><input class="input" name="name" required></label>
+          <label class="form-field"><span class="form-label">Phone</span><input class="input" name="phone" placeholder="2376XXXXXXXX" required></label>
+          <label class="form-field"><span class="form-label">City</span><input class="input" name="city" placeholder="Douala" required></label>
+          <label class="form-field"><span class="form-label">Delivery</span><select class="select" name="deliveryMethod"><option value="pickup">Pickup</option><option value="shipping">Shipping</option></select></label>
+          <label class="form-field form-field--full"><span class="form-label">Shipping address</span><textarea class="textarea" name="address" placeholder="Required for shipping"></textarea></label>
+          <label class="form-field"><span class="form-label">Payment plan</span><select class="select" name="paymentPlan"><option value="full">Full payment</option><option value="deposit_50_50">50% deposit for physical shipping</option></select></label>
+          <label class="form-field"><span class="form-label">Payment method</span><select class="select" name="method"><option value="campay_momo">MTN Mobile Money</option><option value="campay_orange">Orange Money</option></select></label>
+          <label class="form-field form-field--full"><span><input type="checkbox" name="terms" required> I accept that payment status is confirmed only by secure webhook.</span></label>
+          <div class="form-field--full"><button class="btn btn--accent" type="submit">Initiate payment</button></div>
+        </form></section>
+        <!-- Order summary -->
+        <aside class="card checkout-summary"><h2>Order summary</h2><div data-checkout-summary></div><div class="alert alert--warning" style="margin-top:1rem;">Digital files unlock only after full payment and are downloaded through one-hour signed URLs.</div></aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/shop.js"></script>
+</body>
+</html>

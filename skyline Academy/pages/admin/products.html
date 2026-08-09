@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Admin product management and secure digital uploads.">
+  <title>Admin Products - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../../css/global.css">
+  <link rel="stylesheet" href="../../css/components.css">
+  <link rel="stylesheet" href="../../css/admin.css">
+</head>
+<body data-page="admin-products">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section"><div class="container stack">
+      <!-- Admin banner -->
+      <section class="admin-banner"><p class="page-hero__eyebrow">Products management</p><h1>Create digital or physical products, upload images, private PDFs, and manage stock.</h1><nav class="admin-nav"><a class="btn btn--ghost" href="dashboard.html">Overview</a><a class="btn btn--ghost" href="lessons.html">Lessons</a><a class="btn btn--ghost" href="questions.html">Questions</a><a class="btn btn--accent" href="orders.html">Orders</a></nav></section>
+      <!-- Product editor -->
+      <section class="admin-editor"><form class="card form-grid" enctype="multipart/form-data" data-product-form><h2 class="form-field--full">Product editor</h2><label class="form-field"><span class="form-label">Title</span><input class="input" name="title" required></label><label class="form-field"><span class="form-label">Type</span><select class="select" name="type"><option value="digital">Digital</option><option value="physical">Physical</option></select></label><label class="form-field"><span class="form-label">Category</span><select class="select" name="category"><option value="textbook">Textbook</option><option value="past_questions_pack">Past questions pack</option></select></label><label class="form-field"><span class="form-label">Subject</span><select class="select" name="subject" data-admin-subjects></select></label><label class="form-field"><span class="form-label">Class</span><select class="select" name="classLevel" data-admin-classes></select></label><label class="form-field"><span class="form-label">Price (XAF)</span><input class="input" type="number" name="price" min="0" required></label><label class="form-field"><span class="form-label">Stock (physical only)</span><input class="input" type="number" name="stock" min="0"></label><label class="form-field"><span><input type="checkbox" name="published"> Published</span></label><label class="form-field form-field--full"><span class="form-label">Description</span><textarea class="textarea" name="description" required></textarea></label><label class="form-field"><span class="form-label">Product image</span><input class="input" type="file" name="image" accept="image/png,image/jpeg,image/webp"></label><label class="form-field"><span class="form-label">Private digital PDF</span><input class="input" type="file" name="digitalFile" accept="application/pdf"></label><div class="form-field--full admin-upload-box">Digital PDFs are stored under <strong>/digital</strong>, blocked by Storage Rules, and served only by signed Cloud Function URLs.</div><button class="btn" type="submit">Save product</button></form><aside class="card"><h2>Products</h2><div class="table-wrap"><table class="table"><thead><tr><th>Title</th><th>Type</th><th>Price</th><th>Stock</th><th>Action</th></tr></thead><tbody data-products-table></tbody></table></div></aside></section>
+    </div></main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../../js/config.js"></script>
+  <script type="module" src="../../js/components.js"></script>
+  <script type="module" src="../../js/admin.js"></script>
+</body>
+</html>

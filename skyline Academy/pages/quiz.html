@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Timed GCE quiz practice for SKYLINE ACADEMY.">
+  <title>Quiz - SKYLINE ACADEMY</title>
+  <link rel="stylesheet" href="../css/global.css">
+  <link rel="stylesheet" href="../css/components.css">
+  <link rel="stylesheet" href="../css/quiz.css">
+</head>
+<body data-page="quiz">
+  <div class="page-shell">
+    <!-- Shared navigation -->
+    <div data-header></div>
+    <main id="main-content" class="section">
+      <div class="container quiz-shell">
+        <!-- Quiz area -->
+        <section class="stack"><div class="page-hero__panel"><p class="page-hero__eyebrow">GCE practice</p><h1>Timed quizzes with explanations and attempt history.</h1></div><div class="quiz-question hidden" data-quiz-area><div class="flex--between"><span class="timer-pill">⏱ <span data-timer>15:00</span></span><div><button class="btn btn--small btn--ghost" data-prev-question type="button">Previous</button><button class="btn btn--small" data-next-question type="button">Next</button></div></div><div data-question-card></div><button class="btn btn--accent" data-submit-quiz type="button">Submit quiz</button></div><section class="stack hidden" data-results></section></section>
+        <!-- Quiz setup -->
+        <aside class="sidebar"><h2>Start a quiz</h2><div class="filter-list"><label class="form-field"><span class="form-label">Subject</span><select class="select" name="subject"><option value="all">All</option><option>Mathematics</option><option>Physics</option><option>Biology</option></select></label><label class="form-field"><span class="form-label">Exam</span><select class="select" name="examType"><option value="all">All</option><option value="GCE_O_LEVEL">GCE O Level</option><option value="GCE_A_LEVEL">GCE A Level</option></select></label><label class="form-field"><span class="form-label">Class</span><select class="select" name="classLevel"><option value="all">All</option><option value="FORM_5">Form 5</option><option value="UPPER_SIXTH">Upper Sixth</option></select></label><button class="btn" data-start-quiz type="button">Start quiz</button></div></aside>
+      </div>
+    </main>
+    <!-- Footer -->
+    <div data-footer></div>
+  </div>
+  <script type="module" src="../js/config.js"></script>
+  <script type="module" src="../js/components.js"></script>
+  <script type="module" src="../js/quiz.js"></script>
+</body>
+</html>
